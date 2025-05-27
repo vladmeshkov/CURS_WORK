@@ -1,0 +1,33 @@
+#pragma once
+#include"header.h"
+extern void adminMenu();
+extern void manageTeachers();
+extern void viewClassPerformanceMenu();
+extern void confirmUsers();
+extern void editStudentGrades(User& student, int subjectCode);
+extern void editSingleSubjectGrades(User& student, int subjectCode);
+extern void sortRecordsMenu();
+extern void analyzePerformance();
+extern void viewTeachers();
+extern void addTeacher();
+extern void editTeacher();
+extern void deleteTeacher();
+extern void manageStudents();
+extern void viewStudents();
+extern void addStudent();
+extern void editStudent();
+extern void deleteStudent();
+extern void viewClassPerformance(const string& classGroup);
+extern void teacherMenu(User& currentTeacher);
+extern void showAllTeachers();
+extern void showTeachersBySubject();
+extern void searchTeacher();
+extern void sortStudents();
+extern void sortTeachers();
+extern void viewStudents();               
+extern void showAllStudents();           
+extern void showStudentsByClass();        
+extern void searchStudent();              
+extern void printStudentTableHeader();    
+extern void printStudentTableFooter();    
+extern void printStudent(const User& student);
